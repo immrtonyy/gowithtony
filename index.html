@@ -2,17 +2,21 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>@GoWithTony | GTA VI PS5 Gameplay, Setup Gear &amp; Support</title>
-  <meta name="description" content="Official link hub for @GoWithTony — Grand Theft Auto VI PS5 gameplay, races, micro-guides, Discord community, setup gear, and Ko-fi support." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#080a0f" />
+  <title>@GoWithTony | GTA VI PS5 Gameplay, Discord, Gear &amp; Support</title>
+  <meta name="description" content="Official link hub for @GoWithTony — Grand Theft Auto VI PS5 gameplay, races, micro-guides, Discord community, streaming gear, and Ko-fi support." />
   <link rel="canonical" href="https://immrtonyy.github.io/gowithtony/" />
 
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23ff5e5b'/%3E%3Cstop offset='100%25' stop-color='%23ff9900'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23fff' font-family='system-ui,sans-serif' font-weight='900' font-size='26'%3EGT%3C/text%3E%3C/svg%3E" />
+
   <meta property="og:type" content="profile" />
-  <meta property="og:title" content="@GoWithTony | Gear, Games &amp; Support" />
-  <meta property="og:description" content="Join the Discord, support on Ko-fi, browse featured PS5 &amp; GTA VI links, and check out my gaming setup." />
+  <meta property="og:site_name" content="@GoWithTony" />
+  <meta property="og:title" content="@GoWithTony | GTA VI PS5, Discord &amp; Setup Gear" />
+  <meta property="og:description" content="Join the @GoWithTony Discord, support on Ko-fi, browse featured PS5 &amp; GTA VI links, and view my gaming setup." />
   <meta property="og:url" content="https://immrtonyy.github.io/gowithtony/" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="@GoWithTony | Gear, Games &amp; Support" />
+  <meta name="twitter:title" content="@GoWithTony | GTA VI PS5, Discord &amp; Setup Gear" />
   <meta name="twitter:description" content="GTA VI PS5 gameplay, races, micro-guides, Discord, setup gear, and Ko-fi support." />
 
   <script type="application/ld+json">
@@ -37,87 +41,221 @@
 
   <style>
     :root {
-      --bg: #0b0d11;
-      --surface: #141820;
-      --surface-hover: #1c222e;
-      --border: #262d3d;
-      --text: #f3f4f6;
-      --muted: #9ca3af;
+      --bg: #080a0f;
+      --surface: rgba(20, 25, 35, 0.9);
+      --surface-hover: #1b2230;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(255, 255, 255, 0.16);
+      --text: #f8fafc;
+      --muted: #94a3b8;
       --kofi: #ff5e5b;
-      --kofi-hover: #e54d4a;
+      --kofi-dark: #e14946;
       --discord: #5865f2;
-      --discord-hover: #4752c4;
+      --discord-dark: #4752c4;
       --amazon: #ff9900;
       --accent: #38bdf8;
+      --green: #22c55e;
+      --radius: 14px;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; }
 
     body {
-      background: radial-gradient(circle at top, #161d2b 0%, var(--bg) 62%);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 80% 45% at 50% -10%, rgba(255, 94, 91, 0.16), transparent),
+        radial-gradient(ellipse 70% 40% at 85% 15%, rgba(56, 189, 248, 0.12), transparent);
       color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
       min-height: 100vh;
       display: flex;
       justify-content: center;
-      padding: 2rem 1rem 3rem;
+      padding: 1.75rem 1rem 3.5rem;
       line-height: 1.45;
     }
 
     .hub { width: 100%; max-width: 520px; }
-    .profile { text-align: center; margin-bottom: 1.65rem; }
 
-    .avatar-wrap {
-      width: 90px;
-      height: 90px;
-      margin: 0 auto 0.85rem;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--kofi), var(--amazon));
+    .topbar {
       display: flex;
+      justify-content: space-between;
       align-items: center;
-      justify-content: center;
-      overflow: hidden;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
-      font-size: 1.75rem;
-      font-weight: 800;
-      color: #fff;
-      letter-spacing: -0.03em;
+      margin-bottom: 1.25rem;
     }
 
-    .avatar-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    h1 { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.02em; }
-    .tagline { color: var(--muted); font-size: 0.94rem; margin-top: 0.25rem; }
-
-    .socials {
-      display: flex;
-      justify-content: center;
-      gap: 0.5rem;
-      margin-top: 0.95rem;
-      flex-wrap: wrap;
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.42rem;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 0.32rem 0.72rem;
+      border-radius: 999px;
     }
 
-    .social-pill {
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 8px var(--green);
+    }
+
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--text);
-      text-decoration: none;
-      font-size: 0.82rem;
+      font-size: 0.76rem;
       font-weight: 600;
-      padding: 0.42rem 0.85rem;
+      padding: 0.34rem 0.78rem;
       border-radius: 999px;
       cursor: pointer;
       transition: background 0.15s ease, border-color 0.15s ease;
     }
 
-    .social-pill:hover { background: var(--surface-hover); border-color: var(--accent); }
+    .share-btn:hover { background: var(--surface-hover); border-color: var(--accent); }
+
+    .profile { text-align: center; margin-bottom: 1.5rem; }
+
+    .avatar-ring {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 0.9rem;
+      padding: 3px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--kofi), var(--amazon), var(--accent));
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55);
+    }
+
+    .avatar-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background: #101520;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      font-weight: 900;
+      font-size: 1.65rem;
+      letter-spacing: -0.03em;
+      color: #fff;
+    }
+
+    .avatar-inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .handle-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      justify-content: center;
+    }
+
+    h1 { font-size: 1.65rem; font-weight: 800; letter-spacing: -0.025em; }
+
+    .verified-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 19px;
+      height: 19px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #06101c;
+      font-size: 0.72rem;
+      font-weight: 900;
+    }
+
+    .tagline {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 0.25rem;
+      max-width: 390px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .socials {
+      display: flex;
+      justify-content: center;
+      gap: 0.48rem;
+      margin-top: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .social-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.81rem;
+      font-weight: 600;
+      padding: 0.44rem 0.85rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .social-pill:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 1.55rem 0.15rem 0.6rem;
+    }
 
     .section-title {
-      font-size: 0.74rem;
+      font-size: 0.73rem;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.09em;
       color: var(--muted);
-      margin: 1.5rem 0 0.6rem 0.2rem;
+    }
+
+    .section-note { font-size: 0.7rem; color: var(--muted); }
+
+    .filter-bar {
+      display: flex;
+      gap: 0.42rem;
+      margin-bottom: 0.75rem;
+      overflow-x: auto;
+      padding-bottom: 0.15rem;
+      scrollbar-width: none;
+    }
+    .filter-bar::-webkit-scrollbar { display: none; }
+
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.38rem 0.82rem;
+      border-radius: 999px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn.active {
+      background: var(--text);
+      color: #090b10;
+      border-color: var(--text);
     }
 
     .card {
@@ -126,59 +264,102 @@
       justify-content: space-between;
       gap: 0.85rem;
       width: 100%;
-      padding: 0.85rem 1rem;
+      padding: 0.85rem 0.95rem;
       margin-bottom: 0.65rem;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: var(--radius);
       color: var(--text);
       text-decoration: none;
-      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
+      backdrop-filter: blur(10px);
+      transition: transform 0.14s ease, background 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
     }
 
     .card:hover {
       background: var(--surface-hover);
+      border-color: var(--border-strong);
       transform: translateY(-2px);
-      border-color: #3b4458;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
     }
 
-    .card-left { display: flex; align-items: center; gap: 0.85rem; text-align: left; }
+    .card.hidden { display: none; }
+    .card-left { display: flex; align-items: center; gap: 0.85rem; min-width: 0; }
 
     .thumb {
       width: 48px;
       height: 48px;
-      border-radius: 9px;
-      background: #1e2432;
+      border-radius: 10px;
+      background: #1b2232;
       border: 1px solid var(--border);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.35rem;
       flex-shrink: 0;
       overflow: hidden;
+      font-weight: 800;
+      font-size: 0.78rem;
+      letter-spacing: 0.03em;
     }
 
-    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .card-title { font-weight: 700; font-size: 0.96rem; display: block; }
-    .card-sub { font-size: 0.8rem; color: var(--muted); display: block; margin-top: 0.12rem; }
-    .arrow { color: var(--muted); font-weight: 700; font-size: 1rem; flex-shrink: 0; }
+    .thumb-gta { background: linear-gradient(135deg, #ec4899, #8b5cf6); color: #fff; }
+    .thumb-ps { background: linear-gradient(135deg, #0070d1, #00439c); color: #fff; }
+    .thumb-cod { background: linear-gradient(135deg, #334155, #0f172a); color: #f8fafc; }
+    .thumb-xbox { background: linear-gradient(135deg, #107c10, #0b530b); color: #fff; }
+    .thumb-prime { background: linear-gradient(135deg, #00a8e1, #006699); color: #fff; }
 
-    .card-kofi { background: var(--kofi); border-color: var(--kofi); color: #ffffff; }
-    .card-kofi:hover { background: var(--kofi-hover); border-color: var(--kofi-hover); }
-    .card-kofi .thumb { background: rgba(0, 0, 0, 0.18); border-color: rgba(255, 255, 255, 0.25); }
+    .card-text { min-width: 0; }
+    .card-title-row { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+    .card-title { font-weight: 700; font-size: 0.95rem; }
+
+    .tag-pill {
+      font-size: 0.64rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.14rem 0.45rem;
+      border-radius: 5px;
+      background: rgba(255, 153, 0, 0.16);
+      color: #ffb84d;
+    }
+
+    .card-sub {
+      font-size: 0.79rem;
+      color: var(--muted);
+      display: block;
+      margin-top: 0.14rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .arrow { color: var(--muted); font-weight: 700; font-size: 1.05rem; flex-shrink: 0; }
+
+    .card-kofi {
+      background: linear-gradient(135deg, var(--kofi), var(--kofi-dark));
+      border-color: rgba(255, 255, 255, 0.22);
+      color: #ffffff;
+      box-shadow: 0 8px 24px rgba(255, 94, 91, 0.24);
+    }
+    .card-kofi:hover { background: linear-gradient(135deg, #ff6b68, var(--kofi)); }
+    .card-kofi .thumb { background: rgba(0, 0, 0, 0.2); border-color: rgba(255, 255, 255, 0.25); font-size: 1.25rem; }
     .card-kofi .card-sub, .card-kofi .arrow { color: rgba(255, 255, 255, 0.92); }
 
-    .card-discord { background: var(--discord); border-color: var(--discord); color: #ffffff; }
-    .card-discord:hover { background: var(--discord-hover); border-color: var(--discord-hover); }
-    .card-discord .thumb { background: rgba(0, 0, 0, 0.18); border-color: rgba(255, 255, 255, 0.25); }
+    .card-discord {
+      background: linear-gradient(135deg, var(--discord), var(--discord-dark));
+      border-color: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+      box-shadow: 0 8px 24px rgba(88, 101, 242, 0.22);
+    }
+    .card-discord:hover { background: linear-gradient(135deg, #6875f5, var(--discord)); }
+    .card-discord .thumb { background: rgba(0, 0, 0, 0.2); border-color: rgba(255, 255, 255, 0.25); font-size: 1.25rem; }
     .card-discord .card-sub, .card-discord .arrow { color: rgba(255, 255, 255, 0.92); }
 
-    .card-amz { border-left: 4px solid var(--amazon); }
+    .card-amz { border-left: 3.5px solid var(--amazon); }
 
     details.drawer {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
+      border-radius: var(--radius);
       margin-bottom: 0.75rem;
       overflow: hidden;
     }
@@ -186,9 +367,9 @@
     details.drawer summary {
       list-style: none;
       cursor: pointer;
-      padding: 0.85rem 1rem;
+      padding: 0.85rem 0.95rem;
       font-weight: 700;
-      font-size: 0.92rem;
+      font-size: 0.91rem;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -198,25 +379,27 @@
     details.drawer summary::-webkit-details-marker { display: none; }
     details.drawer summary:hover { background: var(--surface-hover); }
     details.drawer[open] summary { border-bottom: 1px solid var(--border); }
-    .drawer-body { padding: 0.9rem 1rem; }
+    details.drawer[open] .chevron { transform: rotate(45deg); }
+    .chevron { transition: transform 0.18s ease; color: var(--muted); font-size: 1.15rem; font-weight: 600; }
+
+    .drawer-body { padding: 0.9rem 0.95rem; }
 
     .kofi-frame {
       width: 100%;
       height: 540px;
       border: none;
-      border-radius: 8px;
+      border-radius: 10px;
       background: #fff;
     }
 
     .gear-group-label {
-      font-size: 0.72rem;
-      font-weight: 700;
+      font-size: 0.7rem;
+      font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--accent);
       margin: 0.95rem 0 0.45rem;
     }
-
     .gear-group-label:first-child { margin-top: 0; }
 
     .gear-link {
@@ -224,23 +407,25 @@
       align-items: center;
       justify-content: space-between;
       gap: 0.75rem;
-      padding: 0.6rem 0.4rem;
-      border-bottom: 1px solid rgba(38, 45, 61, 0.7);
+      padding: 0.65rem 0.45rem;
+      border-bottom: 1px solid var(--border);
       text-decoration: none;
       color: var(--text);
-      border-radius: 6px;
+      border-radius: 8px;
       transition: background 0.15s ease;
     }
-
     .gear-link:hover { background: var(--surface-hover); }
     .gear-link:last-child { border-bottom: none; }
-    .gear-link strong { display: block; font-size: 0.88rem; }
-    .gear-link span { color: var(--muted); font-size: 0.79rem; display: block; }
+    .gear-link strong { display: block; font-size: 0.87rem; }
+    .gear-link span { color: var(--muted); font-size: 0.78rem; display: block; margin-top: 0.1rem; }
     .gear-badge {
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       color: var(--amazon);
       font-weight: 700;
       white-space: nowrap;
+      background: rgba(255, 153, 0, 0.12);
+      padding: 0.22rem 0.5rem;
+      border-radius: 6px;
     }
 
     footer {
@@ -248,34 +433,73 @@
       padding-top: 1.25rem;
       border-top: 1px solid var(--border);
       text-align: center;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       color: var(--muted);
     }
+
+    footer p + p { margin-top: 0.4rem; opacity: 0.75; }
+
+    .toast {
+      position: fixed;
+      bottom: 1.25rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #1e293b;
+      color: #fff;
+      border: 1px solid var(--border-strong);
+      padding: 0.55rem 1rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+      z-index: 50;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
   </style>
 </head>
 <body>
   <main class="hub">
 
-    <header class="profile">
-      <div class="avatar-wrap">
-        <img src="assets/avatar.jpg" alt="@GoWithTony avatar" onerror="this.parentElement.textContent='GWT';" />
+    <div class="topbar">
+      <div class="status-badge">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Vice City • PS5</span>
       </div>
-      <h1>@GoWithTony</h1>
-      <p class="tagline">GTA VI PS5 Gameplay, Races, Micro-Guides &amp; Gear</p>
-      <nav class="socials" aria-label="Social Channels">
+      <button class="share-btn" type="button" onclick="shareOrCopy()">Share Hub</button>
+    </div>
+
+    <header class="profile">
+      <div class="avatar-ring">
+        <div class="avatar-inner" id="avatarBox">
+          <img src="assets/avatar.jpg" alt="@GoWithTony avatar" onerror="this.parentElement.textContent='GWT';" />
+        </div>
+      </div>
+      <div class="handle-row">
+        <h1>@GoWithTony</h1>
+        <span class="verified-badge" title="Official Creator Hub" aria-label="Official">✓</span>
+      </div>
+      <p class="tagline">Grand Theft Auto VI PS5 gameplay, races, micro-guides &amp; setup gear</p>
+
+      <nav class="socials" aria-label="Official Channels">
         <a class="social-pill" href="https://www.youtube.com/@GoWithTony" target="_blank" rel="noopener">YouTube</a>
         <a class="social-pill" href="https://discord.gg/Hc4cxGUczA" target="_blank" rel="noopener">Discord</a>
         <a class="social-pill" href="https://www.tiktok.com/@GoWithTony" target="_blank" rel="noopener">TikTok</a>
         <a class="social-pill" href="https://www.twitch.tv/GoWithTony" target="_blank" rel="noopener">Twitch</a>
-        <button class="social-pill" type="button" id="copyBtn" onclick="copyHubLink()">Copy Link</button>
+        <button class="social-pill" type="button" onclick="copyHubLink()">Copy Link</button>
       </nav>
     </header>
 
-    <div class="section-title">Support &amp; Community</div>
+    <div class="section-header">
+      <span class="section-title">Support &amp; Community</span>
+    </div>
+
     <a class="card card-kofi" href="https://ko-fi.com/gowithtony" target="_blank" rel="noopener">
       <div class="card-left">
         <div class="thumb" aria-hidden="true">☕</div>
-        <div>
+        <div class="card-text">
           <span class="card-title">Tip / Support @GoWithTony on Ko-fi</span>
           <span class="card-sub">Fuel future GTA VI videos, streams &amp; guides</span>
         </div>
@@ -285,8 +509,8 @@
 
     <details class="drawer">
       <summary>
-        <span>⚡ Quick Tip Here (Inline Ko-fi Panel)</span>
-        <span class="arrow">+</span>
+        <span>⚡ Quick Tip Without Leaving This Page</span>
+        <span class="chevron">+</span>
       </summary>
       <div class="drawer-body">
         <iframe
@@ -301,131 +525,148 @@
     <a class="card card-discord" href="https://discord.gg/Hc4cxGUczA" target="_blank" rel="noopener">
       <div class="card-left">
         <div class="thumb" aria-hidden="true">💬</div>
-        <div>
+        <div class="card-text">
           <span class="card-title">Join the Official @GoWithTony Discord</span>
-          <span class="card-sub">LFG, race lobbies, highlights &amp; community chat</span>
+          <span class="card-sub">LFG lobbies, races, clips &amp; community chat</span>
         </div>
       </div>
       <span class="arrow" aria-hidden="true">&rarr;</span>
     </a>
 
-    <div class="section-title">Featured Games &amp; Gear (Amazon)</div>
+    <div class="section-header">
+      <span class="section-title">Featured Games &amp; Gear</span>
+      <span class="section-note">Paid Amazon links</span>
+    </div>
 
-    <a class="card card-amz" href="https://www.amazon.com/dp/B0H6K928WL?tag=gowithtony20-20" target="_blank" rel="noopener">
-      <div class="card-left">
-        <div class="thumb">
-          <img src="assets/gta6-ps5.jpg" alt="GTA VI PS5" onerror="this.parentElement.textContent='🎮';" />
-        </div>
-        <div>
-          <span class="card-title">Grand Theft Auto VI — PS5</span>
-          <span class="card-sub">Standard Edition</span>
-        </div>
-      </div>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
+    <div class="filter-bar" role="tablist" aria-label="Filter Featured Links">
+      <button class="filter-btn active" type="button" onclick="filterCards('all', this)">All</button>
+      <button class="filter-btn" type="button" onclick="filterCards('gta', this)">GTA VI</button>
+      <button class="filter-btn" type="button" onclick="filterCards('ps5', this)">PS5 &amp; Cards</button>
+      <button class="filter-btn" type="button" onclick="filterCards('perks', this)">Memberships</button>
+    </div>
 
-    <a class="card card-amz" href="https://www.amazon.com/dp/B0H6K49W6Y?tag=gowithtony20-20" target="_blank" rel="noopener">
-      <div class="card-left">
-        <div class="thumb">
-          <img src="assets/gta6-disc.jpg" alt="GTA VI Physical" onerror="this.parentElement.textContent='💿';" />
+    <div id="productList">
+      <a class="card card-amz" data-cat="gta" href="https://www.amazon.com/dp/B0H6K928WL?tag=gowithtony20-20" target="_blank" rel="noopener sponsored">
+        <div class="card-left">
+          <div class="thumb thumb-gta">GTA VI</div>
+          <div class="card-text">
+            <div class="card-title-row">
+              <span class="card-title">Grand Theft Auto VI — PS5</span>
+              <span class="tag-pill">Featured</span>
+            </div>
+            <span class="card-sub">Standard Edition for PlayStation 5</span>
+          </div>
         </div>
-        <div>
-          <span class="card-title">Grand Theft Auto VI — Physical Edition</span>
-          <span class="card-sub">PS5 Disc Release</span>
-        </div>
-      </div>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
 
-    <a class="card card-amz" href="https://www.amazon.com/dp/B0FRGMYJMG?tag=gowithtony20-20" target="_blank" rel="noopener">
-      <div class="card-left">
-        <div class="thumb">
-          <img src="assets/ps5-console.jpg" alt="PlayStation 5" onerror="this.parentElement.textContent='🕹️';" />
+      <a class="card card-amz" data-cat="gta" href="https://www.amazon.com/dp/B0H6K49W6Y?tag=gowithtony20-20" target="_blank" rel="noopener sponsored">
+        <div class="card-left">
+          <div class="thumb thumb-gta">DISC</div>
+          <div class="card-text">
+            <span class="card-title">Grand Theft Auto VI — Physical Edition</span>
+            <span class="card-sub">PlayStation 5 boxed disc release</span>
+          </div>
         </div>
-        <div>
-          <span class="card-title">PlayStation 5 Digital Edition (825GB)</span>
-          <span class="card-sub">Current-gen console</span>
-        </div>
-      </div>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
 
-    <a class="card card-amz" href="https://www.amazon.com/dp/B07C438TMN?tag=gowithtony20-20" target="_blank" rel="noopener">
-      <div class="card-left">
-        <div class="thumb">
-          <img src="assets/psn-card.jpg" alt="PSN Gift Card" onerror="this.parentElement.textContent='💳';" />
+      <a class="card card-amz" data-cat="ps5" href="https://www.amazon.com/dp/B0FRGMYJMG?tag=gowithtony20-20" target="_blank" rel="noopener sponsored">
+        <div class="card-left">
+          <div class="thumb thumb-ps">PS5</div>
+          <div class="card-text">
+            <span class="card-title">PlayStation 5 Digital Edition (825GB)</span>
+            <span class="card-sub">Current-gen console</span>
+          </div>
         </div>
-        <div>
-          <span class="card-title">PlayStation Store Digital Gift Card</span>
-          <span class="card-sub">Instant digital code</span>
-        </div>
-      </div>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
 
-    <a class="card card-amz" href="https://www.amazon.com/dp/B0H37MKQ64?tag=gowithtony20-20" target="_blank" rel="noopener">
-      <div class="card-left">
-        <div class="thumb">
-          <img src="assets/cod-ps5.jpg" alt="Call of Duty PS5" onerror="this.parentElement.textContent='🎯';" />
+      <a class="card card-amz" data-cat="ps5" href="https://www.amazon.com/dp/B07C438TMN?tag=gowithtony20-20" target="_blank" rel="noopener sponsored">
+        <div class="card-left">
+          <div class="thumb thumb-ps">PSN</div>
+          <div class="card-text">
+            <span class="card-title">PlayStation Store Digital Gift Card</span>
+            <span class="card-sub">Instant digital wallet top-up code</span>
+          </div>
         </div>
-        <div>
-          <span class="card-title">Call of Duty — PS5</span>
-          <span class="card-sub">PlayStation 5 edition</span>
-        </div>
-      </div>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
 
-    <a class="card card-amz" href="https://www.amazon.com/dp/B0CMZ42J5K?tag=gowithtony20-20" target="_blank" rel="noopener">
-      <div class="card-left">
-        <div class="thumb">
-          <img src="assets/gamepass.jpg" alt="Xbox Game Pass Core" onerror="this.parentElement.textContent='🟩';" />
+      <a class="card card-amz" data-cat="ps5" href="https://www.amazon.com/dp/B0H37MKQ64?tag=gowithtony20-20" target="_blank" rel="noopener sponsored">
+        <div class="card-left">
+          <div class="thumb thumb-cod">COD</div>
+          <div class="card-text">
+            <span class="card-title">Call of Duty — PS5</span>
+            <span class="card-sub">PlayStation 5 edition</span>
+          </div>
         </div>
-        <div>
-          <span class="card-title">Xbox Game Pass Core Membership</span>
-          <span class="card-sub">Digital membership code</span>
-        </div>
-      </div>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
 
-    <a class="card card-amz" href="https://amzn.to/3X8FFPc" target="_blank" rel="noopener">
-      <div class="card-left">
-        <div class="thumb" aria-hidden="true">📦</div>
-        <div>
-          <span class="card-title">Amazon Prime Free Trial</span>
-          <span class="card-sub">Fast shipping &amp; Prime Gaming perks</span>
+      <a class="card card-amz" data-cat="perks" href="https://www.amazon.com/dp/B0CMZ42J5K?tag=gowithtony20-20" target="_blank" rel="noopener sponsored">
+        <div class="card-left">
+          <div class="thumb thumb-xbox">XBOX</div>
+          <div class="card-text">
+            <span class="card-title">Xbox Game Pass Core Membership</span>
+            <span class="card-sub">Digital multiplayer &amp; catalog code</span>
+          </div>
         </div>
-      </div>
-      <span class="arrow" aria-hidden="true">&rarr;</span>
-    </a>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
 
-    <div class="section-title">Rig &amp; Gear</div>
+      <a class="card card-amz" data-cat="perks" href="https://amzn.to/3X8FFPc" target="_blank" rel="noopener sponsored">
+        <div class="card-left">
+          <div class="thumb thumb-prime">PRIME</div>
+          <div class="card-text">
+            <span class="card-title">Amazon Prime Free Trial</span>
+            <span class="card-sub">Fast delivery &amp; Prime Gaming loot</span>
+          </div>
+        </div>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="card card-amz" data-cat="perks" href="https://amzn.to/4zMuCdb" target="_blank" rel="noopener sponsored">
+        <div class="card-left">
+          <div class="thumb thumb-prime">50%</div>
+          <div class="card-text">
+            <span class="card-title">Amazon Prime Access (EBT / Qualifying Assistance)</span>
+            <span class="card-sub">Discounted Prime membership eligibility</span>
+          </div>
+        </div>
+        <span class="arrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+
+    <div class="section-header">
+      <span class="section-title">My Setup &amp; Gear</span>
+    </div>
+
     <details class="drawer">
       <summary>
-        <span>🖥️ My Gaming &amp; Streaming Setup (PS5, PC &amp; TV)</span>
-        <span class="arrow">+</span>
+        <span>🖥️ Console, Display &amp; Editing Rig Specs</span>
+        <span class="chevron">+</span>
       </summary>
       <div class="drawer-body">
-        <div class="gear-group-label">Console, Display &amp; Audio</div>
+        <div class="gear-group-label">Console, TV &amp; Audio</div>
 
-        <a class="gear-link" href="https://www.amazon.com/s?k=PlayStation+5+Console&tag=gowithtony20-20" target="_blank" rel="noopener">
+        <a class="gear-link" href="https://www.amazon.com/s?k=PlayStation+5+Console&tag=gowithtony20-20" target="_blank" rel="noopener sponsored">
           <div>
             <strong>PlayStation 5 (1TB Disc Edition) + DualSense</strong>
-            <span>Main console for GTA VI gameplay, races &amp; clip capture</span>
+            <span>Primary console for GTA VI gameplay &amp; clip capture</span>
           </div>
           <span class="gear-badge">Amazon &rarr;</span>
         </a>
 
-        <a class="gear-link" href="https://www.amazon.com/s?k=Insignia+55+Inch+F30+4K+Fire+TV&tag=gowithtony20-20" target="_blank" rel="noopener">
+        <a class="gear-link" href="https://www.amazon.com/s?k=Insignia+55+Inch+F30+4K+Fire+TV&tag=gowithtony20-20" target="_blank" rel="noopener sponsored">
           <div>
             <strong>55" Insignia F30 4K UHD Smart Fire TV</strong>
-            <span>Wall-mounted main display for PS5 &amp; PC gaming</span>
+            <span>Wall-mounted main gaming display</span>
           </div>
           <span class="gear-badge">Amazon &rarr;</span>
         </a>
 
-        <a class="gear-link" href="https://www.amazon.com/s?k=Vizio+V51-H6+Soundbar&tag=gowithtony20-20" target="_blank" rel="noopener">
+        <a class="gear-link" href="https://www.amazon.com/s?k=Vizio+V51-H6+Soundbar&tag=gowithtony20-20" target="_blank" rel="noopener sponsored">
           <div>
             <strong>Vizio V51-H6 5.1 Soundbar</strong>
             <span>HDMI ARC surround sound setup</span>
@@ -433,7 +674,7 @@
           <span class="gear-badge">Amazon &rarr;</span>
         </a>
 
-        <a class="gear-link" href="https://www.amazon.com/s?k=HyperX+Cloud+Flight+Wireless+Headset&tag=gowithtony20-20" target="_blank" rel="noopener">
+        <a class="gear-link" href="https://www.amazon.com/s?k=HyperX+Cloud+Flight+Wireless+Headset&tag=gowithtony20-20" target="_blank" rel="noopener sponsored">
           <div>
             <strong>HyperX Cloud Flight Wireless Headset</strong>
             <span>Low-latency wireless audio for PS5 &amp; PC</span>
@@ -441,11 +682,11 @@
           <span class="gear-badge">Amazon &rarr;</span>
         </a>
 
-        <div class="gear-group-label">Editing &amp; PC Gaming Rig</div>
+        <div class="gear-group-label">Editing &amp; PC Gaming Workstation</div>
 
-        <a class="gear-link" href="https://www.amazon.com/s?k=Logitech+G502+Gaming+Mouse&tag=gowithtony20-20" target="_blank" rel="noopener">
+        <a class="gear-link" href="https://www.amazon.com/s?k=Logitech+G502+Gaming+Mouse&tag=gowithtony20-20" target="_blank" rel="noopener sponsored">
           <div>
-            <strong>Logitech G502 Gaming Mouse + Razer Cynosa Pro</strong>
+            <strong>Logitech G502 Mouse + Razer Cynosa Pro Keyboard</strong>
             <span>Paired with Xbox One controller for PC play</span>
           </div>
           <span class="gear-badge">Amazon &rarr;</span>
@@ -454,7 +695,7 @@
         <div class="gear-link">
           <div>
             <strong>Custom PC: Ryzen 7 2700X • GTX 1080 8GB • 32GB DDR4</strong>
-            <span>ASUS Prime X470-Pro • Windows 11 editing &amp; OBS capture rig</span>
+            <span>ASUS Prime X470-Pro • Windows 11 OBS &amp; video editing rig</span>
           </div>
         </div>
       </div>
@@ -462,20 +703,72 @@
 
     <footer>
       <p>As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.</p>
+      <p>&copy; 2026 @GoWithTony</p>
     </footer>
 
   </main>
 
+  <div class="toast" id="toast" role="status" aria-live="polite">Link copied to clipboard!</div>
+
   <script>
+    const HUB_URL = "https://immrtonyy.github.io/gowithtony/";
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => toast.classList.remove("show"), 2000);
+    }
+
     function copyHubLink() {
-      const url = "https://immrtonyy.github.io/gowithtony/";
-      const btn = document.getElementById("copyBtn");
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(() => {
-          btn.textContent = "Copied!";
-          setTimeout(() => { btn.textContent = "Copy Link"; }, 1800);
-        });
+        navigator.clipboard.writeText(HUB_URL)
+          .then(() => showToast("Hub link copied!"))
+          .catch(() => fallbackCopy(HUB_URL));
+      } else {
+        fallbackCopy(HUB_URL);
       }
+    }
+
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("Hub link copied!");
+      } catch (e) {
+        showToast("Copy failed — copy URL from address bar");
+      }
+      document.body.removeChild(ta);
+    }
+
+    function shareOrCopy() {
+      if (navigator.share) {
+        navigator.share({
+          title: "@GoWithTony | GTA VI PS5, Discord & Gear",
+          text: "Check out @GoWithTony's Discord, Ko-fi, and featured PS5 / GTA VI links:",
+          url: HUB_URL
+        }).catch(() => {});
+      } else {
+        copyHubLink();
+      }
+    }
+
+    function filterCards(category, btn) {
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.querySelectorAll("#productList .card").forEach(card => {
+        if (category === "all" || card.dataset.cat === category) {
+          card.classList.remove("hidden");
+        } else {
+          card.classList.add("hidden");
+        }
+      });
     }
   </script>
 </body>
