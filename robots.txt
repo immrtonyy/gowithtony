@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://immrtonyy.github.io/gowithtony/sitemap.xml
